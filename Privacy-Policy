@@ -1,0 +1,53 @@
+# Privacy Policy for VideoMate
+
+**Last updated:** October 28, 2025  
+
+This Privacy Policy describes the policies and procedures of **NSB Solutions Pvt Ltd** ("We", "Our", "Us") on the collection, use, and disclosure of Your information when You use the **VideoMate** mobile application (the "Service").
+
+---
+
+## Information We Collect
+
+VideoMate is a utility tool designed to download videos and save WhatsApp statuses from your device’s storage.  
+We do **not collect, store, or share** any personal information, login credentials, or browsing history from our users.  
+The links you paste are processed on our server solely to fetch download links and are **not stored long-term**.
+
+---
+
+## Permissions We Use
+
+### 1. **Storage / Media Access**
+We require access to your device’s storage (or Photos/Videos on newer Android versions) for the sole purpose of saving downloaded videos or statuses to your gallery.  
+The app **does not access, modify, or delete** any other files on your device.
+
+### 2. **Manage All Files Access (MANAGE_EXTERNAL_STORAGE)**
+VideoMate requests **Manage All Files Access** permission only to allow users to **save WhatsApp statuses** (images or videos) directly into their device’s gallery under a visible folder (like “WhatsApp Statuses”).  
+This permission is **used strictly for file saving** — we do **not read, upload, or share** any of your private data or personal files.
+
+### 3. **Internet Access**
+Required only to fetch public media URLs and download them to your device. No personal or sensitive data is transmitted.
+
+---
+
+## How Your Data Is Used
+
+We only use the data necessary to:
+- Download videos from the provided public URLs.
+- Save media files (videos or WhatsApp statuses) in your device storage.  
+No user data is sold, shared, or stored on our servers.
+
+---
+
+## Changes to This Privacy Policy
+
+We may update Our Privacy Policy from time to time.  
+We will notify You of any changes by posting the new Privacy Policy within the **VideoMate** app.  
+You are advised to review this Privacy Policy periodically for any updates.
+
+---
+
+## Contact Us
+
+If you have any questions about this Privacy Policy,  
+You can contact **NSB Solutions Pvt Ltd** by email:  
+📧 **noumanpirzada2000@gmail.com**
